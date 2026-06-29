@@ -4,7 +4,7 @@ Repositori ini dibuat untuk memenuhi tugas kuliah analisis ekosistem *Open Sourc
 
 ## 🚀 Link Presentasi
 Silakan akses slide presentasi interaktif kami di sini:
-👉 **[KLIK DI SINI UNTUK MEMBUKA SLIDE PRESENTASI](https://username-kamu.github.io/nama-repo-kamu/)**
+[KLIK DI SINI UNTUK MEMBUKA SLIDE PRESENTASI]([https://username-kamu.github.io/nama-repo-kamu/](https://fikall21.github.io/Wordpress-Plugin/))
 *(Catatan: Ganti URL di atas dengan link GitHub Pages yang muncul di menu Settings repositori Anda)*
 
 ---
